@@ -1,0 +1,49 @@
+{
+  "version": "1.0.0",
+  "description": "Security-specific hook configurations",
+  "hooks": [
+    {
+      "name": "security-scan-pre-commit",
+      "description": "Security vulnerability scan before commit",
+      "script": "../scripts/security-scan.sh",
+      "enabled": true,
+      "triggers": ["git-commit"],
+      "severity": "high",
+      "blockOnFailure": true
+    },
+    {
+      "name": "dependency-check",
+      "description": "Check for vulnerable dependencies",
+      "script": "../scripts/security-scan.sh",
+      "enabled": true,
+      "triggers": ["npm-install", "pip-install"],
+      "severity": "critical",
+      "blockOnFailure": true
+    },
+    {
+      "name": "secrets-detection",
+      "description": "Detect exposed secrets and credentials",
+      "script": "../scripts/security-scan.sh",
+      "enabled": true,
+      "triggers": ["git-commit", "git-push"],
+      "severity": "critical",
+      "blockOnFailure": true
+    },
+    {
+      "name": "code-security-review",
+      "description": "Automated security code review",
+      "script": "../scripts/security-scan.sh",
+      "enabled": true,
+      "triggers": ["pull-request"],
+      "severity": "high",
+      "blockOnFailure": false
+    }
+  ],
+  "settings": {
+    "failOnError": true,
+    "timeout": 600,
+    "parallelExecution": false,
+    "reportFormat": "json"
+  }
+}
+

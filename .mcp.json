@@ -1,0 +1,42 @@
+{
+  "version": "1.0.0",
+  "description": "MCP (Model Context Protocol) server definitions",
+  "servers": {
+    "enterprise-database": {
+      "name": "Enterprise Database MCP Server",
+      "description": "MCP server for enterprise database operations",
+      "command": "node",
+      "args": ["../scripts/database-mcp-server.js"],
+      "env": {
+        "DB_HOST": "${DB_HOST}",
+        "DB_PORT": "${DB_PORT}",
+        "DB_NAME": "${DB_NAME}"
+      }
+    },
+    "enterprise-api": {
+      "name": "Enterprise API MCP Server",
+      "description": "MCP server for enterprise API interactions",
+      "command": "node",
+      "args": ["../scripts/api-mcp-server.js"],
+      "env": {
+        "API_BASE_URL": "${API_BASE_URL}",
+        "API_KEY": "${API_KEY}"
+      }
+    },
+    "monitoring": {
+      "name": "Monitoring MCP Server",
+      "description": "MCP server for system monitoring and metrics",
+      "command": "python3",
+      "args": ["../scripts/monitoring-mcp-server.py"],
+      "env": {
+        "MONITORING_ENDPOINT": "${MONITORING_ENDPOINT}"
+      }
+    }
+  },
+  "settings": {
+    "timeout": 30,
+    "retryAttempts": 3,
+    "logLevel": "info"
+  }
+}
+

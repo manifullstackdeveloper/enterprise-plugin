@@ -1,0 +1,26 @@
+{
+  "name": "enterprise-plugin",
+  "description": "Enterprise-grade plugin with security, performance, and compliance features",
+  "version": "1.0.0",
+  "author": {
+    "name": "Enterprise Team"
+  },
+  "commands": {
+    "status": "commands/status.md",
+    "logs": "commands/logs.md"
+  },
+  "agents": {
+    "security-reviewer": "agents/security-reviewer.md",
+    "performance-tester": "agents/performance-tester.md",
+    "compliance-checker": "agents/compliance-checker.md"
+  },
+  "skills": {
+    "code-reviewer": "skills/code-reviewer/SKILL.md",
+    "pdf-processor": "skills/pdf-processor/SKILL.md"
+  },
+  "hooks": {
+    "config": "hooks/hooks.json",
+    "security": "hooks/security-hooks.json"
+  }
+}
+

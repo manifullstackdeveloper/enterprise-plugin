@@ -1,0 +1,40 @@
+{
+  "version": "1.0.0",
+  "description": "Main hook configuration for enterprise plugin",
+  "hooks": [
+    {
+      "name": "pre-commit",
+      "description": "Runs before code commit",
+      "script": "../scripts/security-scan.sh",
+      "enabled": true,
+      "triggers": ["git-commit"]
+    },
+    {
+      "name": "pre-push",
+      "description": "Runs before code push",
+      "script": "../scripts/format-code.py",
+      "enabled": true,
+      "triggers": ["git-push"]
+    },
+    {
+      "name": "pre-deploy",
+      "description": "Runs before deployment",
+      "script": "../scripts/deploy.js",
+      "enabled": true,
+      "triggers": ["deployment"]
+    },
+    {
+      "name": "post-build",
+      "description": "Runs after build completion",
+      "script": "../scripts/security-scan.sh",
+      "enabled": true,
+      "triggers": ["build-complete"]
+    }
+  ],
+  "settings": {
+    "failOnError": true,
+    "timeout": 300,
+    "parallelExecution": false
+  }
+}
+

@@ -1,0 +1,198 @@
+{
+  "name": "enterprise-plugin",
+  "displayName": "Enterprise Plugin",
+  "description": "Enterprise-grade plugin with comprehensive security, performance, and compliance features for Claude Code",
+  "version": "1.0.0",
+  "author": {
+    "name": "Enterprise Team",
+    "email": "manifullstackdeveloper@example.com",
+    "url": "https://github.com/manifullstackdeveloper"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/manifullstackdeveloper/enterprise-plugin.git",
+    "directory": "enterprise-plugin"
+  },
+  "homepage": "https://github.com/manifullstackdeveloper/enterprise-plugin",
+  "bugs": {
+    "url": "https://github.com/manifullstackdeveloper/enterprise-plugin/issues"
+  },
+  "license": "MIT",
+  "keywords": [
+    "enterprise",
+    "security",
+    "compliance",
+    "performance",
+    "code-review",
+    "automation",
+    "devops",
+    "ci-cd",
+    "monitoring",
+    "audit"
+  ],
+  "categories": [
+    "Security",
+    "DevOps",
+    "Code Quality",
+    "Compliance",
+    "Performance"
+  ],
+  "tags": [
+    "security-scanning",
+    "code-review",
+    "performance-testing",
+    "compliance-checking",
+    "pdf-processing",
+    "automation",
+    "hooks",
+    "mcp",
+    "lsp"
+  ],
+  "icon": "https://github.com/manifullstackdeveloper/enterprise-plugin/raw/main/icon.png",
+  "screenshots": [
+    "https://github.com/manifullstackdeveloper/enterprise-plugin/raw/main/screenshots/dashboard.png",
+    "https://github.com/manifullstackdeveloper/enterprise-plugin/raw/main/screenshots/security-scan.png",
+    "https://github.com/manifullstackdeveloper/enterprise-plugin/raw/main/screenshots/compliance-report.png"
+  ],
+  "features": [
+    "Automated security code review and vulnerability scanning",
+    "Performance testing and optimization recommendations",
+    "Regulatory compliance verification (GDPR, HIPAA, SOC 2, PCI-DSS)",
+    "Advanced code review with quality analysis",
+    "PDF document processing and extraction",
+    "Pre-commit and pre-deploy security hooks",
+    "MCP server integration for database and API operations",
+    "LSP support for multiple programming languages",
+    "Comprehensive logging and status monitoring"
+  ],
+  "commands": [
+    {
+      "name": "status",
+      "description": "Check the status of enterprise systems and services",
+      "category": "Monitoring"
+    },
+    {
+      "name": "logs",
+      "description": "Query and analyze enterprise application logs",
+      "category": "Monitoring"
+    }
+  ],
+  "agents": [
+    {
+      "name": "security-reviewer",
+      "description": "Automated security code review and vulnerability assessment",
+      "category": "Security"
+    },
+    {
+      "name": "performance-tester",
+      "description": "Automated performance testing and optimization",
+      "category": "Performance"
+    },
+    {
+      "name": "compliance-checker",
+      "description": "Automated compliance verification and regulatory adherence",
+      "category": "Compliance"
+    }
+  ],
+  "skills": [
+    {
+      "name": "code-reviewer",
+      "description": "Advanced code review skill for analyzing code quality, patterns, and best practices",
+      "category": "Code Quality"
+    },
+    {
+      "name": "pdf-processor",
+      "description": "PDF document processing and extraction skill",
+      "category": "Document Processing"
+    }
+  ],
+  "requirements": {
+    "node": ">=18.0.0",
+    "python": ">=3.8.0",
+    "claude-cli": ">=2.0.0"
+  },
+  "dependencies": {
+    "optional": [
+      "bandit (for Python security scanning)",
+      "eslint (for JavaScript/TypeScript linting)",
+      "black (for Python code formatting)",
+      "prettier (for JavaScript/TypeScript formatting)"
+    ]
+  },
+  "installation": {
+    "method": "git",
+    "instructions": [
+      "1. Clone the repository:",
+      "   git clone https://github.com/manifullstackdeveloper/enterprise-plugin.git",
+      "",
+      "2. Navigate to the plugin directory:",
+      "   cd enterprise-plugin",
+      "",
+      "3. Install optional dependencies (if needed):",
+      "   npm install -g eslint prettier",
+      "   pip install bandit black isort",
+      "",
+      "4. Configure the plugin in your Claude Code settings"
+    ]
+  },
+  "configuration": {
+    "environmentVariables": [
+      "DB_HOST - Database host for MCP server",
+      "DB_PORT - Database port for MCP server",
+      "DB_NAME - Database name for MCP server",
+      "API_BASE_URL - API base URL for MCP server",
+      "API_KEY - API key for authentication",
+      "MONITORING_ENDPOINT - Monitoring service endpoint"
+    ],
+    "settings": {
+      "security": {
+        "failOnError": true,
+        "timeout": 300,
+        "blockOnFailure": true
+      },
+      "hooks": {
+        "enabled": true,
+        "parallelExecution": false
+      }
+    }
+  },
+  "documentation": {
+    "readme": "https://github.com/manifullstackdeveloper/enterprise-plugin/blob/main/README.md",
+    "changelog": "https://github.com/manifullstackdeveloper/enterprise-plugin/blob/main/CHANGELOG.md",
+    "api": "https://github.com/manifullstackdeveloper/enterprise-plugin/blob/main/docs/API.md"
+  },
+  "support": {
+    "email": "support@enterprise.example.com",
+    "issues": "https://github.com/manifullstackdeveloper/enterprise-plugin/issues",
+    "discussions": "https://github.com/manifullstackdeveloper/enterprise-plugin/discussions"
+  },
+  "stats": {
+    "downloads": 0,
+    "rating": 0,
+    "reviews": 0
+  },
+  "badges": [
+    {
+      "type": "license",
+      "text": "MIT",
+      "url": "https://opensource.org/licenses/MIT"
+    },
+    {
+      "type": "version",
+      "text": "v1.0.0",
+      "url": "https://github.com/manifullstackdeveloper/enterprise-plugin/releases"
+    }
+  ],
+  "compatibility": {
+    "claude-code": ">=2.0.0",
+    "platforms": [
+      "macOS",
+      "Linux",
+      "Windows"
+    ]
+  },
+  "releaseNotes": "Initial release with comprehensive enterprise features including security scanning, performance testing, compliance checking, and document processing capabilities.",
+  "lastUpdated": "2024-12-29",
+  "published": true
+}
+

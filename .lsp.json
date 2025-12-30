@@ -1,0 +1,62 @@
+{
+  "version": "1.0.0",
+  "description": "LSP (Language Server Protocol) server configurations",
+  "servers": {
+    "typescript": {
+      "name": "TypeScript Language Server",
+      "command": "typescript-language-server",
+      "args": ["--stdio"],
+      "fileTypes": ["typescript", "javascript", "tsx", "jsx"],
+      "settings": {
+        "typescript.preferences.importModuleSpecifier": "relative",
+        "typescript.format.enable": true
+      }
+    },
+    "python": {
+      "name": "Python Language Server",
+      "command": "pylsp",
+      "args": [],
+      "fileTypes": ["python"],
+      "settings": {
+        "pylsp.plugins.pylint.enabled": true,
+        "pylsp.plugins.autopep8.enabled": true,
+        "pylsp.plugins.pycodestyle.enabled": true
+      }
+    },
+    "bash": {
+      "name": "Bash Language Server",
+      "command": "bash-language-server",
+      "args": ["start"],
+      "fileTypes": ["bash", "sh"],
+      "settings": {
+        "bashIde.explainshellEndpoint": "https://explainshell.com/explain"
+      }
+    },
+    "json": {
+      "name": "JSON Language Server",
+      "command": "vscode-json-languageserver",
+      "args": ["--stdio"],
+      "fileTypes": ["json", "jsonc"],
+      "settings": {
+        "json.schemas": [
+          {
+            "fileMatch": ["plugin.json"],
+            "schema": {
+              "type": "object",
+              "properties": {
+                "name": { "type": "string" },
+                "version": { "type": "string" }
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "settings": {
+    "timeout": 30,
+    "logLevel": "info",
+    "autoStart": true
+  }
+}
+
